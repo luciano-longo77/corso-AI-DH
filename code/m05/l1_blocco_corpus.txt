@@ -1,0 +1,14 @@
+
+# --- Passo 4: addestramento su un corpus intero, non su un solo esempio ---
+corpus = {"segno": 95, "segni": 3, "segne": 2}     # 100 occorrenze dopo «diede»
+n = sum(corpus.values())
+logit = [0.0] * len(candidati)
+for epoca in range(2000):
+    p = softmax(logit)
+    grad = [0.0] * len(candidati)
+    for parola, volte in corpus.items():
+        j = candidati.index(parola)
+        for k in range(len(candidati)):
+            grad[k] += volte / n * (p[k] - (1 if k == j else 0))
+    logit = [l - passo * g for l, g in zip(logit, grad)]
+mostra("\nDopo l'addestramento sul corpus:", softmax(logit))
