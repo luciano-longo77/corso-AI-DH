@@ -172,7 +172,7 @@ Il modello *skip-gram* di word2vec impara due vettori per ogni parola, uno come 
 
 ### Le analogie, e le loro cautele
 
-Mikolov, Yih e Zweig (2013) mostrarono che nei vettori di word2vec certe relazioni corrispondono a direzioni: il vettore di *king* meno *man* più *woman* è vicino a *queen*. Il risultato ha fatto il giro del mondo, ma va letto con cautela. Nel test standard si escludono dalle risposte le parole della domanda (altrimenti spesso la risposta più vicina sarebbe *king* stesso), e studi successivi hanno mostrato che una parte del successo dipende da questa e da altre scelte di valutazione. Le regolarità esistono, ma sono meno nette di quanto suggerisca l'esempio famoso.
+Mikolov, Yih e Zweig (2013) mostrarono che nei vettori di parole appresi da una rete neurale (una rete ricorrente, nel loro caso; lo stesso vale poi per word2vec) certe relazioni corrispondono a direzioni: il vettore di *king* meno *man* più *woman* è vicino a *queen*. Il risultato ha fatto il giro del mondo, ma va letto con cautela. Nel test standard si escludono dalle risposte le parole della domanda (altrimenti spesso la risposta più vicina sarebbe *king* stesso), e studi successivi hanno mostrato che una parte del successo dipende da questa e da altre scelte di valutazione. Le regolarità esistono, ma sono meno nette di quanto suggerisca l'esempio famoso.
 
 ### Letture del livello 3
 
@@ -185,7 +185,7 @@ Mikolov, Yih e Zweig (2013) mostrarono che nei vettori di word2vec certe relazio
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
 | 1 | Jay Alammar, [*The Illustrated Word2vec*](https://jalammar.github.io/illustrated-word2vec/), dalla sezione sul modello linguistico fino al *negative sampling* | 45 min | come si costruiscono le coppie (parola, contesto) dalla finestra scorrevole | quale finestra usa nei suoi esempi, e che cosa cambierebbe con una più piccola? |
-| 2 | Jurafsky e Martin, *Speech and Language Processing*, 3ª ed. in bozza ([web.stanford.edu/~jurafsky/slp3](https://web.stanford.edu/~jurafsky/slp3/)), capitolo 6, sezioni su PPMI e word2vec | 60 min | il calcolo della PPMI su una piccola tabella | sapreste rifare il loro calcolo con i nostri conteggi di `hauea`? |
+| 2 | Jurafsky e Martin, *Speech and Language Processing*, 3ª ed. in bozza ([web.stanford.edu/~jurafsky/slp3](https://web.stanford.edu/~jurafsky/slp3/)), capitolo 5 (*Embeddings*), sezioni su word2vec, e appendice J sulla PPMI | 60 min | il calcolo della PPMI su una piccola tabella | sapreste rifare il loro calcolo con i nostri conteggi di `hauea`? |
 | 3 | TensorFlow, *Embedding Projector* (projector.tensorflow.org), con uno dei dataset word2vec di esempio | 30 min | la ricerca di una parola e la lista dei suoi vicini più prossimi | i vicini di una parola sono sinonimi, parole della stessa funzione o dello stesso tema? |
 | 4 | Levy e Goldberg, 2014, introduzione e sezione 3 | 45 min | il legame fra il prodotto scalare di word2vec e la PMI | che cosa vuol dire «fattorizzazione implicita»? |
 | 5 | [Nota al testo](REPO:docs/Nota_al_testo.md), § 4, e [LOG_ERRORI.csv](REPO:Archive/data/csv/LOG_ERRORI.csv), righe `B-029` e `B-031` | 20 min | le oscillazioni da conservare e quelle uniformate dai modelli | quali delle forme uniformate in `B-031` sarebbero vicine in uno spazio distribuzionale? |

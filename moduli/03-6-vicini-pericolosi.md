@@ -143,9 +143,9 @@ Bolukbasi e altri (2016) hanno individuato negli embedding di word2vec una direz
 
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
-| 1 | 3Blue1Brown, *But what is a GPT? Visual intro to transformers* (YouTube, serie *Neural networks*, capitolo 5), parte finale sugli embedding che «assorbono» il contesto | 20 min | l'immagine del vettore che si sposta passando negli strati | che cosa corrisponde, nel video, al nostro parametro `ALFA`? |
+| 1 | 3Blue1Brown, *Transformers, the tech behind LLMs* (titolo originale *But what is a GPT? Visual intro to transformers*; YouTube, serie *Neural networks*, capitolo 5), parte finale sugli embedding che «assorbono» il contesto | 20 min | l'immagine del vettore che si sposta passando negli strati | che cosa corrisponde, nel video, al nostro parametro `ALFA`? |
 | 2 | Jay Alammar, *The Illustrated BERT, ELMo, and co.* (blog, 2018) | 40 min | il passaggio dagli embedding statici a quelli contestuali | come illustra la differenza fra le due `croce`? |
-| 3 | Jurafsky e Martin, *Speech and Language Processing*, 3ª ed. in bozza, capitolo 6, sezione su bias ed embedding | 30 min | gli esempi di associazioni stereotipate | quale meccanismo della lezione 3.5 le produce? |
+| 3 | Jurafsky e Martin, *Speech and Language Processing*, 3ª ed. in bozza, capitolo 5, sezione *Bias and Embeddings* | 30 min | gli esempi di associazioni stereotipate | quale meccanismo della lezione 3.5 le produce? |
 | 4 | Ethayarajh, 2019, introduzione e figure | 40 min | l'andamento della somiglianza fra occorrenze della stessa parola negli strati | perché il coseno «medio» fra parole a caso non è zero? |
 | 5 | [Profilo del testimone](REPO:profili/BCP-2-Qq-A-31.md), sezione su geminate, scempie e vocali, e [Nota al testo](REPO:docs/Nota_al_testo.md), § 4 | 30 min | le forme del testimone con una forma attesa moderna accanto | quali di queste coppie sono, per un modello, vicini pericolosi? |
 

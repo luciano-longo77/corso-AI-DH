@@ -162,7 +162,7 @@ Per voi la conseguenza è precisa: la ripetibilità piena richiede **pesi, softw
 
 ### Quanto sono trasparenti i produttori
 
-Nel 2023 un gruppo di Stanford guidato da Rishi Bommasani ha pubblicato il *Foundation Model Transparency Index*, che valuta i grandi produttori su un centinaio di indicatori: dati, calcolo, lavoro umano, valutazione, usi a valle. Il risultato principale era che nessun produttore si avvicinava alla trasparenza piena, e che le informazioni più scarse riguardavano proprio i dati di addestramento. I modelli a pesi aperti ottenevano in genere punteggi migliori sugli indicatori di accesso, non necessariamente su quelli dei dati. È la distinzione del livello 1, misurata.
+Nel 2023 un gruppo di Stanford guidato da Rishi Bommasani ha pubblicato il *Foundation Model Transparency Index*, che valuta i grandi produttori su un centinaio di indicatori: dati, calcolo, lavoro umano, valutazione, usi a valle. Il risultato principale era che nessun produttore si avvicinava alla trasparenza piena, e che le informazioni più scarse riguardavano proprio i dati di addestramento. I produttori che rilasciavano i pesi ottenevano in genere i punteggi complessivi più alti, ma nemmeno loro arrivavano alla trasparenza piena sui dati: pesi aperti non significa dati documentati. È la distinzione del livello 1, misurata.
 
 ### La definizione dell'OSI
 

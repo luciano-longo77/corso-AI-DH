@@ -108,7 +108,7 @@ Il quinto caso è il più pericoloso. Nessuna parola in comune: il recupero non 
 
 ### Il costo dell'isolamento
 
-L'isolamento non è gratuito. Un sotto-agente rilegge da capo istruzioni e materiale, e se ne lanciate cinque pagate cinque volte. Anthropic, descrivendo nel 2025 un proprio sistema di ricerca con più agenti, ha riportato che consuma molti più token di una normale conversazione: un ordine di grandezza in più. Conviene quando il compito si divide in parti davvero indipendenti, e quando tenere pulito il contesto principale vale più dei token spesi.
+L'isolamento non è gratuito. Un sotto-agente rilegge da capo istruzioni e materiale, e se ne lanciate cinque pagate cinque volte. Anthropic, descrivendo nel 2025 un proprio sistema di ricerca con più agenti, ha riportato che consuma molti più token di una normale conversazione: circa quindici volte tanto, un ordine di grandezza in più (un singolo agente, circa quattro volte). Conviene quando il compito si divide in parti davvero indipendenti, e quando tenere pulito il contesto principale vale più dei token spesi.
 
 E c'è un rischio che conoscete dalla lezione 8.5. Il risultato breve che il sotto-agente restituisce è un **riassunto**, scritto da un modello. Ha gli stessi rischi di ogni compattazione: può perdere ciò che conta e conservare ciò che è sbagliato. Un sotto-agente che confronta due passate e riferisce «nessuna divergenza rilevante» ha già deciso che cosa è rilevante.
 

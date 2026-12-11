@@ -178,7 +178,7 @@ Un'ultima nota tecnica che vi servirà nel modulo 6. Molti modelli hanno due tab
 
 ### Letture del livello 3
 
-- Jurafsky e Martin, *Speech and Language Processing*, 3ª ed. in bozza, capitolo 6 (*Vector Semantics and Embeddings*), sezioni sul coseno.
+- Jurafsky e Martin, *Speech and Language Processing*, 3ª ed. in bozza, capitolo 5 (*Embeddings*; nelle bozze precedenti era il capitolo 6, *Vector Semantics and Embeddings*), sezioni sul coseno.
 - Press e Wolf, *Using the Output Embedding to Improve Language Models*, EACL 2017.
 - Radford e altri, *Language Models are Unsupervised Multitask Learners*, 2019: la sezione 2.3 indica la dimensione del vocabolario, la tabella 2 le dimensioni dei quattro modelli GPT-2.
 
@@ -187,8 +187,8 @@ Un'ultima nota tecnica che vi servirà nel modulo 6. Molti modelli hanno due tab
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
 | 1 | 3Blue1Brown, *Essence of linear algebra* (YouTube), capitolo 1 sui vettori e capitolo sul prodotto scalare (*Dot products and duality*) | 30 min | l'interpretazione geometrica del prodotto scalare come proiezione | perché il prodotto scalare è zero fra due frecce ad angolo retto? |
-| 2 | 3Blue1Brown, *But what is a GPT? Visual intro to transformers* (YouTube, serie *Neural networks*, capitolo 5), la parte sugli embedding | 25 min | la tabella degli embedding come matrice e l'idea di «direzioni» nello spazio | quante righe e quante colonne ha la tabella che mostra? |
-| 3 | Jurafsky e Martin, capitolo 6, sezioni su vettori di parole e coseno | 45 min | l'esempio con i conteggi di contesto e il calcolo del coseno | il loro esempio è costruito come il nostro con `hauea` e `aveva`? |
+| 2 | 3Blue1Brown, *Transformers, the tech behind LLMs* (titolo originale *But what is a GPT? Visual intro to transformers*; YouTube, serie *Neural networks*, capitolo 5), la parte sugli embedding | 25 min | la tabella degli embedding come matrice e l'idea di «direzioni» nello spazio | quante righe e quante colonne ha la tabella che mostra? |
+| 3 | Jurafsky e Martin, capitolo 5, sezioni su vettori di parole e coseno | 45 min | l'esempio con i conteggi di contesto e il calcolo del coseno | il loro esempio è costruito come il nostro con `hauea` e `aveva`? |
 | 4 | Jay Alammar, [*The Illustrated Word2vec*](https://jalammar.github.io/illustrated-word2vec/), prima parte, fino agli esempi sui vettori di parole | 30 min | la rappresentazione di una persona come vettore di tratti di personalità | che cosa corrisponde, nel suo esempio, alla nostra tabella con *madre*, *gran*, *casa*? |
 
 ## Percorsi trasversali che passano da qui

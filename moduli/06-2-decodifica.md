@@ -191,7 +191,7 @@ E i modelli «che ragionano»? Generano prima una lunga sequenza di token di rag
 |---|---|---|---|---|
 | 1 | [Patrick von Platen, *How to generate text*](https://huggingface.co/blog/how-to-generate), blog di Hugging Face, fino alla sezione «Sampling» | 40 min | le figure ad albero del greedy e del beam search | nel suo esempio, quale sequenza il greedy perde, e con quale probabilità? |
 | 2 | Andrej Karpathy, *Let's build GPT: from scratch, in code, spelled out* (YouTube, 2023), la funzione `generate` | 30 min | il ciclo che aggiunge un token e ricomincia | dove, nel codice, il token scelto rientra nel contesto? |
-| 3 | Holtzman e altri, 2019, figura 1 e sezione 3 | 40 min | la curva della probabilità per token del testo umano contro quella del beam search | perché il testo umano «oscilla» e quello del beam no? |
+| 3 | Holtzman e altri, 2019, figura 2 e sezione 3 | 40 min | la curva della probabilità per token del testo umano contro quella del beam search | perché il testo umano «oscilla» e quello del beam no? |
 | 4 | Il programma del laboratorio | 30 min | il confronto fra greedy e fascio | con quali probabilità iniziali il greedy trova la sequenza migliore? |
 | 5 | [docs/PARAMETRI.md](REPO:docs/PARAMETRI.md), sezione «Ruolo del loop K» | 20 min | la frase sulle due passate che valgono come una | come la spieghereste con l'immagine dell'urna? |
 

@@ -167,7 +167,7 @@ Con tre neuroni possiamo leggere a occhio che cosa calcola ciascuno. Con migliai
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
 | 1 | [TensorFlow Playground](https://playground.tensorflow.org/), dataset «Exclusive or», un solo strato nascosto: provate 1, 2, 3 neuroni | 25 min | le piccole immagini dentro ciascun neurone nascosto, che mostrano che cosa calcola | con due neuroni, che forma ha la regione «accesa» di ciascuno? Somiglia a un NOR o a un NAND? |
-| 2 | Michael Nielsen, *Neural Networks and Deep Learning*, capitolo 4, «A visual proof that neural nets can compute any function» | 60 min | come due neuroni formano un «rettangolo» | che cosa il teorema non garantisce, secondo Nielsen? |
+| 2 | Michael Nielsen, *Neural Networks and Deep Learning*, capitolo 4, «A visual proof that neural nets can compute any function» | 60 min | come due neuroni formano un «rettangolo» (il *bump* di Nielsen) | che cosa il teorema non garantisce, secondo Nielsen? |
 | 3 | Goodfellow, Bengio e Courville, sezione 6.4, «Architecture Design», in particolare la discussione sull'approssimazione universale e la profondità | 40 min | l'argomento per cui la profondità riduce il numero di unità necessarie | che cosa intendono gli autori con «riusare» le caratteristiche? |
 | 4 | Chris Olah, Alexander Mordvintsev e Ludwig Schubert, *Feature Visualization*, «Distill», 2017 ([distill.pub](https://distill.pub/2017/feature-visualization/)) | 40 min | le immagini che eccitano neuroni di strati diversi | come cambia, dallo strato basso a quello alto, ciò a cui i neuroni rispondono? |
 

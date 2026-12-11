@@ -196,7 +196,7 @@ Andrej Karpathy, in una sua presentazione divulgativa del 2023, ha proposto un'a
 | 1 | Andrej Karpathy, *Intro to Large Language Models* (YouTube, 2023), la parte sul «sistema operativo» dei modelli | 30 min | la finestra di contesto come memoria di lavoro | che cosa corrisponde, nel vostro protocollo, alla «memoria di massa»? |
 | 2 | Andrej Karpathy, *Deep Dive into LLMs like ChatGPT* (YouTube, 2025), la parte sulla conoscenza nei parametri e nel contesto | 30 min | la distinzione fra ricordo vago (parametri) e memoria di lavoro (contesto) | in quale dei due vive `segne`, in una passata cieca? |
 | 3 | [Anthropic, *Effective context engineering for AI agents*](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), 2025, prime sezioni | 30 min | la definizione di contesto come risorsa finita | quali componenti del contesto elencati nell'articolo ritrovate in una passata B? |
-| 4 | [Documentazione di Claude Code](https://code.claude.com/docs), la pagina sulla memoria e sui file `CLAUDE.md` | 20 min | quando e dove vengono letti i file di memoria | che cosa scrivereste nel `CLAUDE.md` di un progetto di trascrizione? |
+| 4 | [Documentazione di Claude Code](https://code.claude.com/docs/en/memory), la pagina sulla memoria e sui file `CLAUDE.md` | 20 min | quando e dove vengono letti i file di memoria | che cosa scrivereste nel `CLAUDE.md` di un progetto di trascrizione? |
 | 5 | Olsson e altri, 2022, introduzione | 40 min | la definizione di apprendimento nel contesto | perché un esempio sbagliato in un prompt è più pericoloso di una frase sbagliata? |
 
 ## Percorsi trasversali che passano da qui

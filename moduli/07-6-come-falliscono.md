@@ -218,7 +218,7 @@ Su un altro asse, METR (Kwa e altri, *Measuring AI Ability to Complete Long Task
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
 | 1 | Il programma del laboratorio, con il passo 3 | 40 min | la differenza fra righe visibili e invisibili | che cosa cambia se l'errore condiviso sale a 0,10? |
-| 2 | [Anthropic, *Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), sezioni «When (and when not) to use agents» e «Workflows» | 40 min | i cinque schemi di catena fissa | quale schema corrisponde al vostro loop K? |
+| 2 | [Anthropic, *Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), sezioni «When (and when not) to use agents» e «Building blocks, workflows, and agents» | 40 min | i cinque schemi di catena fissa | quale schema corrisponde al vostro loop K? |
 | 3 | [Note editoriali di A 31](REPO:data/trascrizioni/A31_note-editoriali.md), sezioni «Due meccanismi d'errore distinti» e «L'inversione del bias e l'indipendenza delle fonti» | 40 min | i dati sul consenso a maggioranza nelle unità 5 e 6 | perché il voto sbagliava nell'unità 5 e non nell'unità 6? |
 | 4 | Yao e altri, *τ-bench*, 2024, sezione sulla metrica pass^k | 30 min | la curva di pass^k al crescere di k | per un lotto di dieci unità, quale k vi interessa? |
 | 5 | Huang e altri, 2023, introduzione e conclusioni | 30 min | la distinzione fra correzione con e senza segnale esterno | quali strumenti del protocollo forniscono un segnale esterno? |

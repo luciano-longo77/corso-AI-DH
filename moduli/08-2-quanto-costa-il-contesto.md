@@ -113,7 +113,7 @@ Il programma del laboratorio confronta le tre situazioni con i nostri numeri:
 | compattazione ogni 10 passi a un riassunto di 3.000 token | 930.000 | 63% |
 | prefisso in memoria, sconto ipotetico al 10% | 948.000 token pieni | 64% |
 
-Il «10%» è un'ipotesi per l'esercizio: nella documentazione di Anthropic, al momento in cui scriviamo, la lettura di un prefisso già memorizzato costa un decimo del prezzo normale dei token in ingresso, e la prima scrittura in memoria costa un po' di più del prezzo normale. Altri fornitori hanno regole diverse, e le tariffe cambiano: controllate sempre la pagina dei prezzi.
+Il «10%» è un'ipotesi per l'esercizio: nella documentazione di Anthropic, al momento in cui scriviamo, la lettura di un prefisso già memorizzato costa di norma un decimo del prezzo normale dei token in ingresso (per alcuni modelli recenti anche meno), e la prima scrittura in memoria costa un po' di più del prezzo normale. Altri fornitori hanno regole diverse, e le tariffe cambiano: controllate sempre la pagina dei prezzi.
 
 Notate che le due tecniche hanno effetti simili su un agente di trenta passi, ma si comportano in modo molto diverso se i passi aumentano. Con 60 passi la compattazione porta il totale al 40% del caso base, il caching solo al 78%: il caching non tocca il termine quadratico. Le due tecniche non sono alternative, si sommano.
 
@@ -182,13 +182,13 @@ cioè **lineare** in n. Il prezzo è nascosto in r: un riassunto troppo corto pe
 
 - Pope e altri, *Efficiently Scaling Transformer Inference*, 2022: le due fasi, riempimento e generazione, e il ruolo della KV cache.
 - Ainslie e altri, *GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints*, 2023: la condivisione di chiavi e valori fra teste.
-- [Documentazione Anthropic sul prompt caching](https://docs.claude.com/en/docs/build-with-claude/prompt-caching): durata della memoria, prezzi, ordine dei blocchi.
+- [Documentazione Anthropic sul prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching): durata della memoria, prezzi, ordine dei blocchi.
 
 ## Percorso di studio guidato
 
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
-| 1 | [Documentazione Anthropic sul prompt caching](https://docs.claude.com/en/docs/build-with-claude/prompt-caching) | 40 min | che cosa invalida la memoria, in che ordine sono considerati strumenti, sistema e messaggi | che cosa succede se modificate la descrizione di uno strumento? |
+| 1 | [Documentazione Anthropic sul prompt caching](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) | 40 min | che cosa invalida la memoria, in che ordine sono considerati strumenti, sistema e messaggi | che cosa succede se modificate la descrizione di uno strumento? |
 | 2 | La pagina dei prezzi del fornitore che usate | 15 min | prezzo dei token in ingresso, in uscita, in memoria | quanto costerebbe, ai prezzi di oggi, la pipeline del livello 2? |
 | 3 | [Anthropic, *Effective context engineering for AI agents*](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents), 2025, la parte sul contesto come risorsa finita | 20 min | l'idea di «budget» di attenzione | perché un contesto grande che entra nella finestra può essere comunque un problema? |
 | 4 | Andrej Karpathy, *Let's build GPT: from scratch, in code, spelled out* (YouTube, 2023), la parte sulla generazione | 40 min | come il modello genera un token alla volta rileggendo il contesto | in quale punto del codice servirebbe una KV cache? |
@@ -339,7 +339,7 @@ Si riutilizza solo la norma; il profilo, che viene dopo la parte variabile, va r
 
 ### Passo 5. Guardate un contesto vero
 
-Se usate Claude Code, aprite una sessione nel repository del protocollo, chiedetegli di leggere il Prompt B e il profilo, e poi usate il comando che mostra l'occupazione della finestra di contesto (nelle versioni recenti `/context`; il comando `/cost` mostra invece la spesa della sessione). Se non usate Claude Code, fate lo stesso ragionamento su una chat: contate quanti documenti avete allegato e quante volte li avete «pagati».
+Se usate Claude Code, aprite una sessione nel repository del protocollo, chiedetegli di leggere il Prompt B e il profilo, e poi usate il comando che mostra l'occupazione della finestra di contesto (nelle versioni recenti `/context`; il comando `/usage`, di cui `/cost` è ora un alias, mostra invece la spesa della sessione). Se non usate Claude Code, fate lo stesso ragionamento su una chat: contate quanti documenti avete allegato e quante volte li avete «pagati».
 
 <details><summary>Che cosa osservare</summary>
 

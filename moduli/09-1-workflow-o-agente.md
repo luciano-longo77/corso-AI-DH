@@ -201,7 +201,7 @@ Un'ultima precisazione, perché è facile confondersi. Un workflow ha un **perco
 
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
-| 1 | Anthropic, [*Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), fino a «Workflows» | 30 min | la definizione di workflow e agente; il «modello aumentato» | dove collochereste la procedura del § 3 del Protocollo? |
+| 1 | Anthropic, [*Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), fino a «Building block: The augmented LLM» compresa | 30 min | la definizione di workflow e agente; il «modello aumentato» | dove collochereste la procedura del § 3 del Protocollo? |
 | 2 | Lo stesso testo, sezioni «When (and when not) to use agents» e «Agents» | 20 min | le condizioni in cui un agente conviene | quali delle quattro domande di questa lezione ritrovate nel testo? |
 | 3 | Kapoor e altri, *AI Agents That Matter*, 2024, introduzione e conclusioni | 45 min | la critica ai confronti che ignorano il costo | che cosa sarebbe, nel vostro progetto, una «linea di base semplice»? |
 | 4 | Anthropic, [*How we built our multi-agent research system*](https://www.anthropic.com/engineering/multi-agent-research-system) | 40 min | i dati sul consumo di token | per quale compito del vostro progetto il costo varrebbe la pena? |

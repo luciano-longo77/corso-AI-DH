@@ -179,7 +179,7 @@ I confronti sistematici fra prompting, recupero e fine-tuning sono ancora pochi 
 | 2 | Nel repository: [note editoriali](REPO:data/trascrizioni/A31_note-editoriali.md), *Che cosa misura la variabilità del livello B, rivisto* | 20 min | lacune e contraddizioni del prompt | quali dei tre difetti si riparano con il prompting, e come? |
 | 3 | La documentazione di [Transkribus](https://www.transkribus.org) o di eScriptorium sull'addestramento di modelli HTR | 40 min | quante pagine trascritte servono per addestrare un modello su una mano | quante carte di A 31 servirebbero? |
 | 4 | Ovadia e altri, 2023, introduzione e risultati | 40 min | il confronto fra recupero e fine-tuning | il risultato vale anche per comportamenti, o solo per conoscenze? |
-| 5 | Dietterich, 2000, sezione 2 | 30 min | la condizione sugli errori dei membri dell'insieme | come si traduce nel criterio di «indipendenza dei bias» del vostro PARAMETRI? |
+| 5 | Dietterich, 2000, sezione 1 (introduzione) | 30 min | la condizione sugli errori dei membri dell'insieme | come si traduce nel criterio di «indipendenza dei bias» del vostro PARAMETRI? |
 
 ## Percorsi trasversali che passano da qui
 

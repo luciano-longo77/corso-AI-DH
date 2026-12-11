@@ -146,7 +146,7 @@ Affinare tutti i parametri di un modello grande costa molto. La tecnica più dif
 
 ### Letture del livello 3
 
-- Long Ouyang e altri, *Training language models to follow instructions with human feedback*, 2022, sezione 3 (la fase supervisionata).
+- Long Ouyang e altri, *Training language models to follow instructions with human feedback*, 2022, sezione 3 (metodi e dati, compresa la fase supervisionata).
 - Chunting Zhou e altri, *LIMA: Less Is More for Alignment*, 2023.
 - Zorik Gekhman e altri, *Does Fine-Tuning LLMs on New Knowledge Encourage Hallucinations?*, 2024.
 - Edward J. Hu e altri, *LoRA: Low-Rank Adaptation of Large Language Models*, 2021.

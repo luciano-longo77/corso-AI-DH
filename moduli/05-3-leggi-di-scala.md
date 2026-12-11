@@ -48,7 +48,7 @@ Due anni dopo Jordan Hoffmann e i suoi colleghi di DeepMind rifecero i conti con
 
 ### Perché oggi si va oltre
 
-Se siete stati attenti, avrete notato una cosa strana. Ho fatto l'esempio di un modello da 8 miliardi di parametri addestrato su 15.000 miliardi di token. Sono quasi duemila token per parametro, cento volte la regola di Chinchilla. È un esempio realistico: Meta ha dichiarato di aver addestrato in questo modo il più piccolo dei suoi modelli Llama 3, nel 2024. Perché?
+Se siete stati attenti, avrete notato una cosa strana. Ho fatto l'esempio di un modello da 8 miliardi di parametri addestrato su 15.000 miliardi di token. Sono quasi duemila token per parametro, cento volte la regola di Chinchilla. È un esempio realistico: Meta ha dichiarato di aver addestrato in questo modo, su oltre 15.000 miliardi di token, il modello Llama 3 da 8 miliardi di parametri, pubblicato nell'aprile 2024. Perché?
 
 Perché Chinchilla risponde a una domanda precisa: come ottenere il modello migliore *spendendo il meno possibile in addestramento*. Ma un modello si addestra una volta e si usa milioni di volte. Ogni volta che lo usate, il costo dipende dalle sue dimensioni, non da quanti dati ha letto. Allora conviene spendere di più nell'addestramento per ottenere un modello piccolo e bravo, che costerà poco a ogni uso. È una scelta economica, non scientifica, e oggi è la norma.
 

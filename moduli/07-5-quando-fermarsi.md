@@ -168,7 +168,7 @@ C'è infine un problema di valutazione, che anticipa il modulo 10. Misurare se u
 ### Letture del livello 3
 
 - [Anthropic, *Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), 2024: la parte sui punti di controllo umani e sulle condizioni d'arresto.
-- [Documentazione Anthropic sull'uso degli strumenti](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview): i valori di `stop_reason` e il loro trattamento nel ciclo.
+- [Documentazione Anthropic sui valori di `stop_reason`](https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons): i valori di `stop_reason` e il loro trattamento nel ciclo.
 - Il Prompt B v2.3 del protocollo, § 6 e regola R10: [prompts/prompt-B-interpretativa.md](REPO:prompts/prompt-B-interpretativa.md).
 
 ## Percorso di studio guidato

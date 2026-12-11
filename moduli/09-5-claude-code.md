@@ -154,7 +154,7 @@ Le richieste di conferma sono uno strato debole per un motivo che non è tecnico
 ### Letture del livello 3
 
 - Documentazione di Claude Code, pagine su permessi, hook, sotto-agenti e skill (code.claude.com/docs): leggetele come specifiche di uno strato di controllo.
-- Anthropic, *Claude Code: Best practices for agentic coding*, 2025.
+- Anthropic, *Claude Code: Best practices for agentic coding*, 2025: il post è stato poi assorbito nella documentazione, alla pagina *Best practices for Claude Code*.
 - James Reason, *Human Error*, Cambridge University Press, 1990: il modello degli strati.
 
 ## Percorso di studio guidato
@@ -163,7 +163,7 @@ Le richieste di conferma sono uno strato debole per un motivo che non è tecnico
 |---|---|---|---|---|
 | 1 | Documentazione di Claude Code, [permessi](https://code.claude.com/docs/en/permissions) | 40 min | l'ordine deny, ask, allow; gli esempi di regole che non riconoscono varianti | quale regola scrivereste per proteggere la cartella delle passate? |
 | 2 | Documentazione di Claude Code, [hook](https://code.claude.com/docs/en/hooks), parte su `PreToolUse` | 40 min | l'oggetto JSON in ingresso, i codici di uscita | che cosa vede il modello quando un hook lo blocca? |
-| 3 | Anthropic, [*Claude Code: Best practices for agentic coding*](https://www.anthropic.com/engineering/claude-code-best-practices) | 30 min | che cosa mettere nel `CLAUDE.md` | che cosa scrivereste nel `CLAUDE.md` della cartella del progetto finale? |
+| 3 | Documentazione di Claude Code, [*Best practices for Claude Code*](https://code.claude.com/docs/en/best-practices) | 30 min | che cosa mettere nel `CLAUDE.md` | che cosa scrivereste nel `CLAUDE.md` della cartella del progetto finale? |
 | 4 | [Protocollo](REPO:protocollo/Protocollo_v1.2.md), § 3, «Componenti» | 15 min | i prompt come skill versionate | quale problema risolve la skill, e quale no? |
 | 5 | Documentazione di Claude Code, pagine su sotto-agenti e skill | 30 min | come si definiscono, con quali strumenti | a quale sotto-agente dareste solo strumenti di lettura? |
 

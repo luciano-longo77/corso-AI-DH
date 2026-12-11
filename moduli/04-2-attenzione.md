@@ -200,7 +200,7 @@ Seguite quest'ordine. Il tempo è indicativo.
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
 | 1 | [Jay Alammar, *The Illustrated Transformer*](https://jalammar.github.io/illustrated-transformer/), fino a «Matrix Calculation of Self-Attention» | 40 min | le figure di query, key, value; i numeri d'esempio | sapreste rifare la sua figura con «il 3(z)o Vin cenzo»? |
-| 2 | 3Blue1Brown, *Attention in transformers, visually explained* (YouTube, serie *Neural networks*, capitolo 6) | 30 min | l'esempio dell'aggettivo che «aggiorna» il nome | che cosa rappresenta, nel video, il vettore valore? |
+| 2 | 3Blue1Brown, *Attention in transformers, step-by-step* (titolo originale *Attention in transformers, visually explained*; YouTube, serie *Neural networks*, capitolo 6) | 30 min | l'esempio dell'aggettivo che «aggiorna» il nome | che cosa rappresenta, nel video, il vettore valore? |
 | 3 | Andrej Karpathy, *Let's build GPT: from scratch, in code, spelled out* (YouTube, 2023), la parte sulla self-attention | 60 min | il «trucco matematico» della media pesata con una matrice triangolare | perché la maschera si applica prima della softmax e non dopo? |
 | 4 | Vaswani e altri, 2017, sezione 3.2 | 30 min | la formula e la nota sul fattore √d_k | la loro spiegazione del fattore coincide con quella del livello 3? |
 | 5 | Elhage e altri, 2021, introduzione e sezione sui circuiti QK e OV | 90 min | la separazione fra «dove guardare» (QK) e «che cosa copiare» (OV) | come si traduce questa separazione nello schedario? |

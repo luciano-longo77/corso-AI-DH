@@ -103,17 +103,17 @@ Per il vostro caso, per fortuna, la questione ha poche conseguenze pratiche: anc
 
 ### La trasparenza dei testi generati
 
-L'articolo 50 riguarda gli obblighi di trasparenza per alcuni sistemi e per i contenuti generati o manipolati artificialmente. Fra le sue disposizioni c'è un obbligo, per chi usa un sistema che genera o manipola testo pubblicato allo scopo di informare il pubblico su questioni di interesse pubblico, di rendere noto che il testo è stato generato artificialmente. E c'è un trattamento specifico per i casi in cui il contenuto è stato sottoposto a **revisione umana o a controllo editoriale**, e una persona ne detiene la **responsabilità editoriale**.
+L'articolo 50 riguarda gli obblighi di trasparenza per alcuni sistemi e per i contenuti generati o manipolati artificialmente. Fra le sue disposizioni c'è un obbligo, per chi usa un sistema che genera o manipola testo pubblicato allo scopo di informare il pubblico su questioni di interesse pubblico, di rendere noto che il testo è stato generato artificialmente. E l'obbligo non si applica, fra l'altro, quando il contenuto è stato sottoposto a **revisione umana o a controllo editoriale** e una persona fisica o giuridica ne detiene la **responsabilità editoriale** (art. 50, paragrafo 4).
 
 Non serve stabilire qui se un'edizione critica rientri nella prima ipotesi. Notate piuttosto che il vostro protocollo è costruito esattamente come il caso che il regolamento tratta in modo specifico: ogni lezione verificata sull'originale, la norma e l'apparato decisi dall'editore, la responsabilità editoriale dichiarata. E notate che, comunque si legga l'articolo, la vostra dichiarazione d'uso, di cui parleremo nella lezione 12.6, va oltre ciò che il regolamento potrebbe chiedere. La ragione per cui la scrivete non è giuridica, è scientifica.
 
 ### L'alfabetizzazione
 
-Un ultimo punto generale. Il regolamento contiene una disposizione, all'articolo 4, sull'**alfabetizzazione in materia di AI**: chi fornisce e chi usa sistemi di AI deve adottare misure per assicurare che il personale che li usa abbia competenze sufficienti. È una disposizione formulata in termini ampi, che riguarda soprattutto le istituzioni. Ma ha un'eco interessante per voi: un corso come questo, e un protocollo che documenta come i modelli sbagliano, sono esattamente il tipo di competenza di cui la norma parla.
+Un ultimo punto generale. Il regolamento contiene una disposizione, all'articolo 4, sull'**alfabetizzazione in materia di AI**: chi fornisce e chi usa sistemi di AI deve adottare misure per assicurare che il personale che li usa abbia competenze adeguate. Il regolamento di modifica del 2026 (si veda il paragrafo sul calendario) ha riformulato l'articolo: l'obbligo resta, ma senza imporre un livello determinato di competenza, e vi si affianca un compito di promozione per la Commissione e gli Stati membri. È una disposizione formulata in termini ampi, che riguarda soprattutto le istituzioni. Ma ha un'eco interessante per voi: un corso come questo, e un protocollo che documenta come i modelli sbagliano, sono esattamente il tipo di competenza di cui la norma parla.
 
 ### Il calendario, con prudenza
 
-Il regolamento è entrato in vigore nel 2024, ma le sue disposizioni si applicano **per scaglioni**, fra il 2025 e il 2027: prima i divieti e l'alfabetizzazione, poi gli obblighi per i modelli per finalità generali, poi il grosso delle regole sui sistemi ad alto rischio. La Commissione europea ha accompagnato l'applicazione con linee guida e con un codice di buone pratiche per i fornitori di modelli per finalità generali, e sono state discusse proposte di semplificazione che toccano anche alcune scadenze. Per questo, quando scrivete una proposta o una sezione etica, **verificate lo stato al momento in cui scrivete**, sul testo consolidato e sulle pagine ufficiali della Commissione, e citate la data della verifica.
+Il regolamento è entrato in vigore il 1° agosto 2024, ma le sue disposizioni si applicano **per scaglioni**: dal febbraio 2025 i divieti e l'alfabetizzazione, dall'agosto 2025 gli obblighi per i modelli per finalità generali, dall'agosto 2026 la maggior parte delle altre regole, compresi gli obblighi di trasparenza dell'articolo 50. La Commissione europea ha accompagnato l'applicazione con linee guida e con un codice di buone pratiche per i fornitori di modelli per finalità generali. Nel novembre 2025 ha poi proposto un pacchetto di semplificazione, il cosiddetto *omnibus digitale* sull'AI, adottato nel 2026 come regolamento (UE) 2026/1744: fra l'altro rinvia gli obblighi per i sistemi ad alto rischio (secondo le sintesi ufficiali, al dicembre 2027 per gli ambiti dell'allegato III e all'agosto 2028 per i prodotti dell'allegato I) e riformula l'articolo 4. Per questo, quando scrivete una proposta o una sezione etica, **verificate lo stato al momento in cui scrivete**, sul testo consolidato e sulle pagine ufficiali della Commissione, e citate la data della verifica.
 
 ### Nel vostro lavoro: diritti sul vostro testo
 
@@ -165,7 +165,7 @@ Quella parte la regolano altre norme, non giuridiche ma della comunità scientif
 
 ### Letture del livello 3
 
-- [Regolamento (UE) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), versione italiana: articoli 2, 3, 4 e 50, con i considerando corrispondenti.
+- [Regolamento (UE) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj), versione italiana: articoli 2, 3, 4 e 50, con i considerando corrispondenti; e il [regolamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), che lo modifica (leggete il testo consolidato).
 - [Regolamento (UE) 2016/679 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj), articoli 5 e 6 sui principi e sulle basi giuridiche.
 - Direttiva (UE) 2019/790, articoli 3, 4 e 14.
 - Decreto legislativo 22 gennaio 2004, n. 42, *Codice dei beni culturali e del paesaggio*, articoli 107 e 108, nel testo vigente.

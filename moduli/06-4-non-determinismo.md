@@ -160,7 +160,7 @@ Un segnale migliore della divergenza sarebbe la probabilità stessa, la log-prob
 
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
-| 1 | [Documentazione di Python, *Floating-Point Arithmetic: Issues and Limitations*](https://docs.python.org/3/tutorial/floatingpoint.html) | 25 min | l'esempio di 0,1 + 0,2 | perché 0,1 non si può rappresentare esattamente? |
+| 1 | [Documentazione di Python, *Floating-Point Arithmetic: Issues and Limitations*](https://docs.python.org/3/tutorial/floatingpoint.html) | 25 min | l'esempio di 0,1 + 0,1 + 0,1, che non dà esattamente 0,3 | perché 0,1 non si può rappresentare esattamente? |
 | 2 | Horace He e Thinking Machines Lab, *Defeating Nondeterminism in LLM Inference*, 2025, la prima metà | 45 min | la distinzione fra concorrenza e invarianza al lotto | perché il carico del server cambia il risultato di una singola richiesta? |
 | 3 | [docs/PARAMETRI.md](REPO:docs/PARAMETRI.md), sezione «Ruolo del loop K» | 20 min | il paragrafo «Che cosa ha misurato il lotto 1» | quale risultato rende K «non decisivo»? |
 | 4 | [data/trascrizioni/A31_note-editoriali.md](REPO:data/trascrizioni/A31_note-editoriali.md), le sezioni sul livello A delle unità cc. 3v-4r e cc. 4v-5r | 30 min | le due tabelle delle righe divergenti | come spieghereste il passaggio di Claude da 16 a 0 righe divergenti? |

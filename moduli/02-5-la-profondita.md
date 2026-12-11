@@ -175,7 +175,7 @@ I transformer usano la **layer normalization** (Ba, Kiros e Hinton, 2016), che n
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
 | 1 | Michael Nielsen, *Neural Networks and Deep Learning*, capitolo 5, «Why are deep neural networks hard to train?» | 60 min | la misura della «velocità di apprendimento» di ciascuno strato | perché, secondo Nielsen, il problema non è solo che il gradiente svanisce ma che è instabile? |
-| 2 | Andrej Karpathy, *Building makemore Part 3: Activations & Gradients, BatchNorm* (YouTube, 2022) | 1 ora e mezza | gli istogrammi delle attivazioni e dei gradienti strato per strato | che cosa succede agli istogrammi quando Karpathy cambia la scala dell'inizializzazione? |
+| 2 | Andrej Karpathy, *Building makemore Part 3: Activations & Gradients, BatchNorm* (YouTube, 2022) | 2 ore | gli istogrammi delle attivazioni e dei gradienti strato per strato | che cosa succede agli istogrammi quando Karpathy cambia la scala dell'inizializzazione? |
 | 3 | He e altri, *Deep Residual Learning for Image Recognition*, 2016, introduzione e figura 1 | 30 min | il fenomeno per cui una rete più profonda ha errore di addestramento maggiore | perché quel fenomeno non è sovradattamento? |
 | 4 | [TensorFlow Playground](https://playground.tensorflow.org/), dataset a spirale, sei strati nascosti, attivazione sigmoide e poi ReLU | 20 min | la velocità con cui la perdita scende nei due casi | con la sigmoide, gli strati vicini all'ingresso cambiano durante l'addestramento? |
 

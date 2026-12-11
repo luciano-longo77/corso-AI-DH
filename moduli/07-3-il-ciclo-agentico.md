@@ -197,7 +197,7 @@ Due varianti del ciclo base sono così comuni da meritare un nome.
 |---|---|---|---|---|
 | 1 | Il programma del laboratorio, con i passi 2-5 eseguiti | 60 min | la riga dove il contesto cresce | dove mettereste un limite al numero di passi, e quale? |
 | 2 | [Anthropic, *Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), sezioni «What are agents?» e «Agents» | 30 min | la figura del ciclo con l'ambiente | dove sta, nella figura, il vostro editore? |
-| 3 | [Documentazione Anthropic sull'uso degli strumenti](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview), la parte sul ciclo e sulle chiamate parallele | 30 min | come si restituiscono più risultati nello stesso turno | perché i risultati paralleli vanno in un solo messaggio? |
+| 3 | [Documentazione Anthropic sulle chiamate parallele di strumenti](https://platform.claude.com/docs/en/agents-and-tools/tool-use/parallel-tool-use) | 30 min | come si restituiscono più risultati nello stesso turno | perché i risultati paralleli vanno in un solo messaggio? |
 | 4 | Russell e Norvig, capitolo 2, prime sezioni | 45 min | agente, ambiente, percezioni, azioni | il vostro agente di confronto delle passate è un «agente reattivo semplice» o ha uno stato interno? |
 | 5 | Le note editoriali di A 31, sezione «Provenienza e versioni» | 15 min | sub-agenti e chat indipendenti | che cosa cambia, per la misura del loop K, fra le due modalità? |
 

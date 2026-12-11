@@ -186,7 +186,7 @@ Gao, Schulman e Hilton (2023) hanno misurato la sovra-ottimizzazione in modo con
 | 1 | Hugging Face, *Illustrating Reinforcement Learning from Human Feedback (RLHF)* (articolo del blog, 2022) | 30 min | lo schema in tre fasi e il ruolo della penalità KL | dove, nello schema, entra il «freno» del laboratorio? |
 | 2 | Andrej Karpathy, *Deep Dive into LLMs like ChatGPT* (YouTube, 2025), la parte su RLHF | 30 min | perché, secondo lui, RLHF non è vero apprendimento per rinforzo | quale esempio fa di un modello che «inganna» il modello di ricompensa? |
 | 3 | Nathan Lambert, *Reinforcement Learning from Human Feedback* (libro gratuito, rlhfbook.com), capitoli sul modello di ricompensa e sull'ottimizzazione diretta | 90 min | la perdita di Bradley-Terry e la derivazione di DPO | la sua derivazione coincide con quella del livello 3? |
-| 4 | Gao, Schulman, Hilton, 2023, figura 1 | 20 min | le due curve, ricompensa approssimata e vera | quale analogo potreste misurare su A 31, con il giudizio dell'editore come ricompensa vera? |
+| 4 | Gao, Schulman, Hilton, 2023, le prime figure | 20 min | le due curve, ricompensa approssimata e vera | quale analogo potreste misurare su A 31, con il giudizio dell'editore come ricompensa vera? |
 | 5 | Sharma e altri, 2023, introduzione e prime figure | 30 min | come la compiacenza nasce dai giudizi umani | quale forma di compiacenza vi aspettereste in un modello che trascrive per voi? |
 
 ## Percorsi trasversali che passano da qui

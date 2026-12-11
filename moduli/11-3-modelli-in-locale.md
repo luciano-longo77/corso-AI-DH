@@ -60,7 +60,7 @@ Ma «poco» non vuol dire «niente», e al livello 2 vedremo esattamente dove ca
 Non dovete scrivere voi il programma che esegue il modello. Ne esistono di diffusi e gratuiti.
 
 - **llama.cpp** è un motore di esecuzione scritto per funzionare bene sui processori comuni e sulle schede grafiche dei portatili. Ha un proprio formato di file per i pesi quantizzati, **GGUF**, che contiene in un unico file pesi, tokenizzatore e configurazione.
-- **Ollama** è uno strumento costruito sopra quel motore, che riduce tutto a un comando: scaricate un modello con il suo nome, e lo usate da terminale o da un vostro programma.
+- **Ollama** è uno strumento nato sopra quel motore (dal 2025 usa per alcuni modelli un motore proprio, sulla stessa libreria di base), che riduce tutto a un comando: scaricate un modello con il suo nome, e lo usate da terminale o da un vostro programma.
 
 Quando scaricate un modello in formato GGUF, il nome del file vi dice di solito il livello di quantizzazione, con sigle come `Q8_0` o `Q4_K_M`. Quella sigla fa parte dell'identità dello strumento, come il numero di versione del Prompt B.
 

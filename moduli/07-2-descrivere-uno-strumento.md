@@ -209,7 +209,7 @@ Per voi la traduzione è immediata: la scelta di `enum: ["K1", "K2"]` invece di 
 
 ### Letture del livello 3
 
-- [JSON Schema, *Understanding JSON Schema*](https://json-schema.org/understanding-json-schema), capitoli sui tipi e sugli oggetti.
+- [JSON Schema, *JSON Schema reference*](https://json-schema.org/understanding-json-schema/reference) (la guida un tempo intitolata *Understanding JSON Schema*), pagine sui tipi e sugli oggetti.
 - [Anthropic, *Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), 2024, appendice 2 sulla progettazione degli strumenti.
 - Yang e altri, *SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering*, 2024.
 - Willard e Louf, *Efficient Guided Generation for Large Language Models*, 2023.
@@ -218,9 +218,9 @@ Per voi la traduzione è immediata: la scelta di `enum: ["K1", "K2"]` invece di 
 
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
-| 1 | [*Understanding JSON Schema*](https://json-schema.org/understanding-json-schema), sezioni «type», «object», «enum» | 45 min | gli esempi di oggetti validi e non validi | come scrivereste lo schema di una riga del vostro log? |
+| 1 | [*JSON Schema reference*](https://json-schema.org/understanding-json-schema/reference), pagine «Type-specific keywords», «object», «Enumerated and constant values» | 45 min | gli esempi di oggetti validi e non validi | come scrivereste lo schema di una riga del vostro log? |
 | 2 | [Anthropic, *Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), appendice 2 | 30 min | i consigli sulle descrizioni e l'esempio dei percorsi assoluti | quale strumento del protocollo ha più bisogno di un dispositivo *poka-yoke*? |
-| 3 | [Documentazione Anthropic sull'uso degli strumenti](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview), parte sulle buone pratiche per le definizioni | 30 min | che cosa raccomanda di mettere nella descrizione | la vostra descrizione di `cerca_nel_profilo` rispetta quelle raccomandazioni? |
+| 3 | [Documentazione Anthropic sulla definizione degli strumenti](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools), sezione «Best practices for tool definitions» | 30 min | che cosa raccomanda di mettere nella descrizione | la vostra descrizione di `cerca_nel_profilo` rispetta quelle raccomandazioni? |
 | 4 | Yang e altri, *SWE-agent*, 2024, sezione sull'interfaccia | 60 min | come sono stati riprogettati i comandi per leggere e modificare file | quali scelte di progetto riducono gli errori dell'agente senza cambiare il modello? |
 | 5 | Il profilo del testimone di A 31, sezione «Come si usa questo profilo» | 20 min | la regola d'uso | come tradurreste quella regola nella descrizione di uno strumento? |
 

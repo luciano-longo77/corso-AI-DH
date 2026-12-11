@@ -110,7 +110,7 @@ Il sotto-agente parte vuoto. Quindi le istruzioni del principale devono contener
 
 È un problema che conoscete benissimo: è il problema del Prompt B. Le note editoriali, all'unità cc. 3v-4r, concludono che «la variabilità al livello B non misura il modello: misura i buchi del prompt». Lo stesso vale per un sotto-agente: dove le istruzioni tacciono, i sotto-agenti divergono anche da sé stessi.
 
-C'è anche una critica autorevole all'uso disinvolto dei sotto-agenti. Il gruppo che sviluppa l'agente Devin, in un testo intitolato *Don't Build Multi-Agents* (Cognition, 2025), sostiene che sotto-agenti che lavorano in parallelo senza condividere il contesto prendono decisioni implicite incompatibili, e che i risultati, ricomposti, non stanno insieme. La loro raccomandazione è usarli per compiti di lettura e ricerca, ben delimitati, non per costruire pezzi che devono combaciare.
+C'è anche una critica autorevole all'uso disinvolto dei sotto-agenti. Il gruppo che sviluppa l'agente Devin, in un testo intitolato *Don't Build Multi-Agents* (Cognition, 2025), sostiene che sotto-agenti che lavorano in parallelo senza condividere il contesto prendono decisioni implicite incompatibili, e che i risultati, ricomposti, non stanno insieme. La loro raccomandazione è preferire, di norma, un agente unico che lavora in sequenza con tutto il contesto; i sotto-agenti accettabili sono quelli a cui si affida una domanda ben delimitata, da leggere e riferire, non la costruzione di pezzi che devono combaciare.
 
 ### Nel vostro lavoro: le fonti scelte per la direzione del bias
 

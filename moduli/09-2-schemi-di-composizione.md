@@ -183,7 +183,7 @@ Lo schema orchestratore e lavoratori ha un costo che gli altri non hanno: le ist
 
 ### Letture del livello 3
 
-- Anthropic, *Building effective agents*, 2024, sezione «Workflows».
+- Anthropic, *Building effective agents*, 2024, sezione «Building blocks, workflows, and agents».
 - Wu, Terry, Cai, *AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts*, CHI 2022.
 - Wang e altri, *Self-Consistency Improves Chain of Thought Reasoning in Language Models*, 2022.
 - Madaan e altri, *Self-Refine: Iterative Refinement with Self-Feedback*, 2023; Huang e altri, *Large Language Models Cannot Self-Correct Reasoning Yet*, 2023. Leggeteli insieme.
@@ -192,7 +192,7 @@ Lo schema orchestratore e lavoratori ha un costo che gli altri non hanno: le ist
 
 | | risorsa | tempo | che cosa cercare | domanda a cui rispondere |
 |---|---|---|---|---|
-| 1 | Anthropic, [*Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), sezione «Workflows» | 40 min | i cinque schemi e il loro esempio d'uso | per ciascuno schema, qual è l'esempio del testo e quale sarebbe il vostro? |
+| 1 | Anthropic, [*Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents), sezione «Building blocks, workflows, and agents» | 40 min | i cinque schemi e il loro esempio d'uso | per ciascuno schema, qual è l'esempio del testo e quale sarebbe il vostro? |
 | 2 | [Note editoriali](REPO:data/trascrizioni/A31_note-editoriali.md), «Confronto dei modelli», livello A cc. 3v-4r | 30 min | dove la maggioranza sbagliava | quale schema avrebbe intercettato quelle righe, e quale no? |
 | 3 | [Profilo del testimone](REPO:profili/BCP-2-Qq-A-31.md), «Come si usa» e «Il richiamo di fine carta» | 20 min | le abitudini elencabili in anticipo | quali regole di instradamento se ne ricavano? |
 | 4 | Huang e altri, 2023, introduzione e conclusioni | 40 min | perché l'autocorrezione senza segnale esterno non funziona | che cosa sarebbe un segnale esterno per il livello B? |
