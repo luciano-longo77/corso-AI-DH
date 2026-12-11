@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Corso di AI per le DH</title>
+<meta name="claude:search" content="Corso personale di intelligenza artificiale in forma di videolezioni scritte: dodici moduli in tre parti, dentro un modello linguistico, gli agenti, l'ecosistema, con un progetto finale su un manoscritto palermitano di età moderna. Ogni lezione ha tre livelli di approfondimento, un percorso di studio guidato, percorsi tematici trasversali e un laboratorio pratico; si segna l'avanzamento, si prova un simulatore di generazione e un calcolatore del tasso d'errore. Aspetto di codice rubricato, bianco, blu lapislazzuli e rosso. Simile a una piattaforma di corsi online o a un manuale universitario.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: un corso da seguire per mesi, calmo, preciso, con la voce di chi insegna
+   IDEA un codice rubricato: fascicoli e carte, rubriche rosse per ciò che conta, livelli come gradi di lettura
+   PICTURE nella pagina iniziale la mappa del corso con l'avanzamento; nella lezione il testo stesso, con le bande dei livelli
+   COLOUR bianco carta, inchiostro #15161c, lapislazzuli #1f3a93, rosso di rubrica #c8102e
+   TYPE Spectral per i titoli, Source Sans 3 per il testo
+   LAYOUT pagina iniziale: titolo e avanzamento, come si usa, mappa, percorsi, strumenti; lezione: briciole, titolo, barra dei livelli, testo a 72 caratteri, completamento, precedente e successiva */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1220);--ink:light-dark(#15161c,#e9eaf2);--mut:light-dark(#555a6b,#a6abc0);--lap:light-dark(#1f3a93,#16255e);--lapx:light-dark(#1f3a93,#9db3ff);--lapt:light-dark(#e9edf8,#1a2140);--rub:light-dark(#c8102e,#ff5a6e);--rule:light-dark(#d9dce6,#2b3150);--card:light-dark(#f6f7fb,#161a2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:700;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+a{color:var(--lapx)}
+.band{padding-block:clamp(26px,4vw,52px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.small{font-size:14px;color:var(--mut)}
+.bar{height:10px;background:var(--lapt);margin:10px 0 6px}
+.bar i{display:block;height:100%;background:var(--rub);width:0;transition:width .4s}
+button.b,a.b{font:600 16px "Source Sans 3",sans-serif;min-height:44px;padding:0 18px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+button.b:focus-visible,a.b:focus-visible{outline:3px solid var(--rub);outline-offset:2px}
+button.b:disabled{opacity:.45;cursor:default}
+a.b.fill{background:var(--rub);border-color:var(--rub);color:#fff}
+header.top{border-bottom:1px solid var(--rule)}
+header.top{padding:10px max(5vw,16px)}
+.topin{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;max-width:1240px;margin:0 auto}
+.brand{font:700 19px Spectral,serif;text-decoration:none;color:var(--ink)}
+.topnav{display:flex;flex-wrap:wrap;gap:2px}
+.topnav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:8px 10px;min-height:40px;display:flex;align-items:center}
+.topnav a:hover,.topnav a:focus-visible{background:var(--lapt)}
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;align-items:end}
+.hero h1{font-size:clamp(34px,5vw,52px);margin:0}
+.lead{font-size:19px;max-width:62ch;margin:14px 0 0;color:var(--mut)}
+.prog{border-top:4px solid var(--ink);padding-top:12px}
+.prog b{font:700 clamp(40px,6vw,64px)/1 Spectral,serif;display:block}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px 28px;margin-top:6px}
+.how div{border-top:3px solid var(--ink);padding-top:8px}
+.how b{font-family:Spectral,serif;font-size:19px;display:block;margin-bottom:2px}
+.sec{font-size:clamp(26px,3.4vw,34px);margin:0 0 14px}
+.part{margin-bottom:34px}
+.part>h3{font-size:22px;margin:0 0 6px;color:var(--lapx)}
+.mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(19em,1fr));gap:18px 26px}
+.mcard{border-top:4px solid var(--ink);padding-top:8px}
+.mcard h4{font:700 19px/1.2 Spectral,serif;margin:0 0 6px;display:flex;gap:10px;align-items:baseline}
+.mcard h4 span{color:var(--lapx);font-size:26px}
+.mcard.done h4 span{color:var(--rub)}
+.mcard ol{list-style:none;margin:0;padding:0}
+.mcard li a{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:6px;text-decoration:none;color:var(--ink);padding:6px 4px;border-bottom:1px solid var(--rule);min-height:40px;align-items:center;font-size:15.5px;line-height:1.3}
+.mcard li a:hover,.mcard li a:focus-visible{background:var(--lapt)}
+.mcard li a .k{color:var(--mut);font-variant-numeric:tabular-nums}
+.dots{display:flex;gap:3px}
+.dots i{width:9px;height:9px;border:1.5px solid var(--mut);border-radius:50%}
+.dots i.on{background:var(--rub);border-color:var(--rub)}
+.paths{display:grid;grid-template-columns:repeat(auto-fill,minmax(19em,1fr));gap:20px 26px}
+.path{background:var(--card);padding:14px 16px}
+.path h4{font:700 19px/1.2 Spectral,serif;margin:0 0 4px}
+.path p{margin:0 0 8px;font-size:15px;color:var(--mut)}
+.path ol{margin:0;padding-left:1.4em;font-size:15.5px}
+.path li{margin:3px 0}
+.blue{background:var(--lap);color:#fff}
+.blue .small{color:#c9d3f5}
+.sim{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.line{font:500 clamp(22px,3vw,30px)/1.6 Spectral,serif;min-height:3.4em;margin:12px 0 18px}
+.tok{display:inline-block;border-bottom:3px solid #7f95dc;margin:0 1px;padding:0 1px}
+.tok.new{border-color:#ff8a99;background:rgba(255,255,255,.12)}
+.cands{display:grid;gap:8px;margin-top:8px}
+.cand{display:grid;grid-template-columns:8em minmax(0,1fr) 4em;gap:10px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);color:#fff;font:inherit;padding:8px 10px;min-height:44px;cursor:pointer;text-align:left}
+.cand:hover,.cand:focus-visible{background:rgba(255,255,255,.18);outline:2px solid #fff;outline-offset:1px}
+.cand .m{height:12px;background:#fff}
+.cand.top .m{background:#ff8a99}
+.cand span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{border-left:4px solid #ff8a99;padding:8px 14px;background:rgba(0,0,0,.18);margin-top:14px;min-height:5em}
+.ctr{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px}
+input[type=range]{accent-color:#ff8a99;width:180px;height:44px}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.tool label{font-weight:600;display:block;margin-bottom:4px}
+textarea{width:100%;min-height:130px;font:16px/1.5 "Source Sans 3",sans-serif;padding:10px;border:1px solid var(--mut);background:var(--bg);color:var(--ink)}
+textarea:focus-visible,input:focus-visible{outline:3px solid var(--rub);outline-offset:1px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin:18px 0}
+.res div{border-top:3px solid var(--ink);padding-top:6px}
+.res b{display:block;font:700 clamp(28px,4vw,40px)/1.1 Spectral,serif;white-space:nowrap}
+.diff{font:17px/1.9 Spectral,serif;background:var(--card);padding:12px 14px;overflow-wrap:anywhere}
+.diff del{background:color-mix(in srgb,var(--rub) 22%,transparent);text-decoration:line-through}
+.diff ins{background:color-mix(in srgb,var(--lapx) 25%,transparent);text-decoration:none;border-bottom:2px solid var(--lapx)}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:4px 32px}
+.gl div{border-top:1px solid var(--rule);padding:10px 0}
+.gl b{font-family:Spectral,serif;font-size:18px;color:var(--lapx)}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;font-weight:600}
+.chk input{width:22px;height:22px;accent-color:var(--rub);flex:none}
+/* lezione */
+.crumb{font-size:15px;color:var(--mut);margin:0 0 8px}
+.crumb a{color:var(--mut)}
+.lhead h1{font-size:clamp(30px,4.4vw,46px);margin:0 0 10px;max-width:24ch}
+.meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags a{font-size:14px;background:var(--lapt);color:var(--ink);text-decoration:none;padding:3px 10px}
+.lvbar{position:sticky;top:0;z-index:5;background:var(--bg);border-block:1px solid var(--rule)}
+.lvbar{padding:6px max(5vw,16px)}
+.lvbar .in{display:flex;gap:4px;overflow-x:auto;max-width:1240px;margin:0 auto}
+.lvbar a:first-child{padding-left:0}
+.lvbar a{flex:none;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:8px 12px;min-height:40px;display:flex;align-items:center;gap:6px}
+.lvbar a:hover,.lvbar a:focus-visible{background:var(--lapt)}
+.lvbar a.on::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--rub)}
+.md{max-width:72ch}
+.md h2{font-size:26px;margin:44px 0 12px;padding-top:12px;border-top:3px solid var(--ink)}
+.md h2.lv,.md h2.lab{color:#fff;border:0;padding:12px 16px}
+.md h2.lv1{background:#1f3a93}.md h2.lv2{background:#2a4fb8}.md h2.lv3{background:#15161c;outline:1px solid var(--rule)}.md h2.lab{background:#c8102e}
+.md h3{font-size:20px;margin:30px 0 8px;letter-spacing:0}
+.md blockquote{margin:16px 0;padding:0;font:italic 500 19px/1.45 Spectral,serif;color:var(--rub)}
+.md blockquote p{margin:0}
+.md code{font-size:.9em;background:var(--lapt);padding:1px 4px;overflow-wrap:anywhere}
+.md .tw{overflow-x:auto;margin:14px 0}
+.md table{border-collapse:collapse;font-size:15px;min-width:100%}
+.md th,.md td{border-bottom:1px solid var(--rule);padding:7px 10px 7px 0;text-align:left;vertical-align:top}
+.md th{border-bottom:2px solid var(--ink)}
+.md details{background:var(--card);margin:10px 0;padding:6px 14px}
+.md summary{cursor:pointer;font-weight:600;min-height:36px;padding-top:4px;color:var(--lapx)}
+.md li{margin:3px 0}
+.md pre{position:relative;background:#14172a;color:#e6e8f2;padding:14px 16px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
+.md pre code{background:none;padding:0;font-size:inherit;overflow-wrap:normal;color:inherit}
+.audio{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-top:14px}
+.audio select{font:15px "Source Sans 3",sans-serif;min-height:40px;max-width:16em;border:1px solid var(--mut);background:var(--bg);color:var(--ink);padding:0 6px}
+.audio .small{margin:0}
+.md .reading{background:color-mix(in srgb,var(--rub) 12%,transparent);outline:2px solid color-mix(in srgb,var(--rub) 45%,transparent);outline-offset:3px}
+.copy{position:absolute;top:6px;right:6px;font:600 13px "Source Sans 3",sans-serif;min-height:32px;padding:0 10px;background:#2b3150;color:#fff;border:0;cursor:pointer}
+.done-box{max-width:72ch;margin-top:40px;border-top:4px solid var(--ink);padding-top:10px}
+.done-box h2{font-size:24px;margin:0 0 6px}
+.pn{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;max-width:72ch;margin-top:28px}
+.pn a{max-width:100%}
+[hidden]{display:none!important}
+@media(max-width:720px){.hero,.sim,.tool{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.cand{grid-template-columns:6.5em minmax(0,1fr) 3.5em}.topnav a{padding:8px 7px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin">
+<a class="brand" href="#inizio">Corso di AI per le DH</a>
+<nav class="topnav" aria-label="Sezioni"><a href="#mappa">Lezioni</a><a href="#percorsi">Percorsi</a><a href="#simulatore">Simulatore</a><a href="#cer">Calcolatore CER</a><a href="#glossario">Glossario</a></nav>
+</div></header>
+
+<div id="home">
+<section class="band" id="inizio"><div class="wrap hero">
+<div>
+<h1>Intelligenza artificiale per le Digital Humanities</h1>
+<p class="lead">Un corso in videolezioni scritte: dentro un modello linguistico, gli agenti, l'ecosistema. Ogni lezione si legge a tre livelli di profondità, ha un percorso di studio guidato e un laboratorio, e torna sempre al tuo lavoro su BCP 2 Qq A 31.</p>
+<div class="ctr"><a class="b fill" id="resume" href="#l-01-1">Comincia dalla prima lezione</a></div>
+</div>
+<div class="prog" aria-live="polite"><b id="pct">0%</b><div class="bar"><i id="pbar"></i></div><div class="small" id="ptxt"></div><button class="b" id="reset" style="margin-top:10px">Azzera avanzamento</button></div>
+</div></section>
+
+<section class="band" style="padding-top:0" aria-labelledby="howh"><div class="wrap">
+<h2 class="sec" id="howh">Come si usa</h2>
+<div class="how">
+<div><b>Una lezione alla volta</b>Le lezioni si leggono in fila: ognuna riprende da dove si è fermata la precedente. Il pulsante in alto ti riporta all'ultima che hai aperto.</div>
+<div><b>Tre livelli</b>Il livello 1 basta per capire il meccanismo. Il 2 lo rifà con i numeri e sul tuo lavoro. Il 3 aggiunge formule, dettagli tecnici e articoli. Scendi fin dove ti serve, anche in un secondo giro.</div>
+<div><b>Percorso guidato e laboratorio</b>Dopo i livelli, una sequenza ordinata di letture e video, con che cosa cercare, poi un laboratorio pratico a passi, con il risultato atteso di ogni passo.</div>
+<div><b>Percorsi trasversali</b>Se ti interessa un tema più che l'ordine del corso, segui un percorso: attraversa lezioni di moduli diversi.</div>
+<div><b>Ascolto</b>In ogni lezione, «Ascolta da qui» legge ad alta voce dal punto in cui sei, evidenziando il paragrafo; il codice e le tabelle si saltano. Doppio clic su un paragrafo per partire da lì. Usa le voci italiane installate nel computer o nel telefono.</div>
+<div><b>Avanzamento</b>In fondo a ogni lezione spunti i livelli letti e il laboratorio. L'avanzamento resta in questo browser.</div>
+</div>
+</div></section>
+
+<section class="band" id="mappa" style="background:var(--card)" aria-labelledby="maph"><div class="wrap">
+<h2 class="sec" id="maph">Le lezioni</h2>
+<div id="map"></div>
+</div></section>
+
+<section class="band" id="percorsi" aria-labelledby="pth"><div class="wrap">
+<h2 class="sec" id="pth">Percorsi trasversali</h2>
+<div class="paths" id="paths"></div>
+</div></section>
+
+<section class="band blue" id="simulatore" aria-labelledby="simh"><div class="wrap sim">
+<div>
+<h2 class="sec" id="simh" style="color:#fff">Come un modello linguistico continua una riga</h2>
+<p class="small">Il modello divide il testo in token e, a ogni passo, assegna una probabilità a ogni continuazione possibile. Scegli tu il prossimo token, oppure premi Passo successivo e lascia che il modello estragga secondo le probabilità. Serve per il modulo 6.</p>
+<div class="line" id="line"></div>
+<div class="ctr">
+<button class="b" id="step" style="color:#fff">Passo successivo</button>
+<button class="b" id="restart" style="color:#fff">Ricomincia</button>
+<label class="small" for="temp">Temperatura <b id="tv">1.0</b></label>
+<input type="range" id="temp" min="0.2" max="2" step="0.1" value="1">
+</div>
+</div>
+<div>
+<div class="small">Candidati per il prossimo token</div>
+<div class="cands" id="cands"></div>
+<div class="note" id="note"></div>
+<p class="small">Esempio didattico: riga e probabilità sono inventate per mostrare il meccanismo.</p>
+</div>
+</div></section>
+
+<section class="band" id="cer" style="background:var(--lapt)" aria-labelledby="cerh"><div class="wrap">
+<h2 class="sec" id="cerh">Calcolatore di CER e WER</h2>
+<p class="small" style="max-width:70ch;margin:0 0 16px">Incolla la trascrizione di riferimento e la passata del modello. Il calcolo avviene solo in questa pagina. Lo stesso calcolo, da riga di comando e riga per riga, è in <code>strumenti/cer.py</code>. Serve per il modulo 10.</p>
+<div class="tool">
+<div><label for="rif">Riferimento (ground truth)</label><textarea id="rif">nelli primi anni della sua infancia / diede segne della futura Santità / che Dio ci hauea di dare.</textarea></div>
+<div><label for="pas">Passata del modello</label><textarea id="pas">nelli primi anni della sua infantia / diede segno della futura Santità / che Dio ci hauea da dare.</textarea></div>
+</div>
+<div class="ctr">
+<label class="chk"><input type="checkbox" id="obar" checked> Ignora barre di riga e di carta</label>
+<label class="chk"><input type="checkbox" id="omin"> Ignora maiuscole</label>
+</div>
+<div class="res" id="res"></div>
+<div class="diff" id="diff" aria-label="Differenze"></div>
+<p class="small">Barrato in rosso: presente nel riferimento, assente nella passata. Sottolineato in blu: aggiunto dalla passata. L'esempio precaricato è costruito per l'esercizio su c. 4r.</p>
+</div></section>
+
+<section class="band" id="glossario" aria-labelledby="glh"><div class="wrap">
+<h2 class="sec" id="glh">Glossario</h2>
+<div class="gl" id="gl"></div>
+</div></section>
+</div>
+
+<div id="lesson" hidden>
+<section class="band lhead" style="padding-bottom:18px"><div class="wrap">
+<p class="crumb" id="crumb"></p>
+<h1 id="ltitle"></h1>
+<div class="meta" id="lmeta"></div>
+<div class="tags" id="ltags"></div>
+<div class="audio" id="audio" aria-label="Ascolto">
+<button class="b" id="aplay" type="button">▶ Ascolta da qui</button>
+<button class="b" id="astop" type="button" hidden>■ Ferma</button>
+<label class="small" for="arate">Velocità</label>
+<select id="arate"><option value="0.8">0,8×</option><option value="0.9">0,9×</option><option value="1" selected>1×</option><option value="1.15">1,15×</option><option value="1.3">1,3×</option><option value="1.5">1,5×</option></select>
+<label class="small" for="avoice">Voce</label><select id="avoice"></select>
+<span class="small" id="anote"></span>
+</div>
+</div></section>
+<nav class="lvbar" aria-label="Parti della lezione"><div class="in" id="lvbar"></div></nav>
+<main class="band" style="padding-top:20px"><div class="wrap">
+<div class="md" id="lbody"></div>
+<div class="done-box"><h2>Che cosa hai fatto di questa lezione</h2><div id="lchk"></div></div>
+<div class="pn" id="pn"></div>
+</div></main>
+</div>
+
+<footer class="band small" style="border-top:1px solid var(--rule)"><div class="wrap">Generato dai file Markdown delle lezioni con <code>strumenti/build.py</code>: per cambiare il corso si modificano quei file. Markdown reso con marked (licenza MIT). L'avanzamento resta solo nel browser in cui lo segni.</div></footer>
+
+<script>/*MARKED*/</script>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>
+{
+const L=JSON.parse(document.getElementById("data").textContent);
+const MODS={"01":"Imparare dai dati","02":"Reti neurali e retropropagazione","03":"Rappresentare il linguaggio","04":"Il transformer","05":"Addestrare un LLM","06":"Generare e vedere","07":"Dal modello all'agente","08":"Contesto e memoria","09":"Architetture e protocolli","10":"Valutare modelli e agenti","11":"L'ecosistema","12":"Limiti, rischi e governance","13":"Progetto finale"};
+const PARTS=[["Parte I · Dentro un LLM",["01","02","03","04","05","06"]],["Parte II · Agenti",["07","08","09","10"]],["Parte III · Ecosistema e pratica",["11","12"]],["Progetto finale",["13"]]];
+const PATHS={P1:["Capire perché il modello regolarizza e allucina","Da dove vengono la forma attesa al posto di quella scritta, l'errore sicuro, la lacuna riempita."],P2:["Dal manoscritto al modello","Il viaggio di una riga: token, vettori, attenzione, generazione, lettura dell'immagine."],P3:["Costruire un agente per la trascrizione","Dagli strumenti al ciclo agentico, al contesto, alle architetture, fino al progetto."],P4:["Misurare e fidarsi","Perdita, valutazione, stabilità e accuratezza, accordo fra lettori, valutare gli agenti."],P5:["La matematica minima","Prodotto scalare, softmax, gradiente, probabilità: solo quello che serve, spiegato."],P6:["L'AI in un progetto di ricerca","Ecosistema, costi, dati, rischi, governance, dichiarazione d'uso."]};
+const LV=[["l1","Livello 1 letto"],["l2","Livello 2 letto"],["l3","Livello 3 letto"],["lab","Laboratorio fatto"]];
+/*GS*/
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let st={};try{st=JSON.parse(localStorage.getItem("corsoAI4")||"{}")}catch(e){st={}}
+const save=()=>{try{localStorage.setItem("corsoAI4",JSON.stringify(st))}catch(e){}};
+const id=l=>`l-${l.mod}-${l.les}`;
+const short=t=>t.replace(/^Lezione\s+[\d.]+\s*·\s*/,"").replace(/^Progetto finale\s*·\s*/,"");
+const keys=l=>l.mod=="13"?["fine"]:LV.map(x=>x[0]);
+const nDone=l=>keys(l).filter(k=>st[id(l)+":"+k]).length;
+function totals(){let a=0,t=0;L.forEach(l=>{a+=nDone(l);t+=keys(l).length});return[a,t]}
+function renderHome(){
+  const[a,t]=totals(),p=t?Math.round(a/t*100):0;
+  $("pct").textContent=p+"%";$("pbar").style.width=p+"%";$("ptxt").textContent=`${a} di ${t} tappe completate · ${L.length} lezioni`;
+  if(L[0])$("resume").href="#"+id(L[0]);
+  const last=L.find(l=>id(l)===st.last);
+  if(last){$("resume").href="#"+id(last);$("resume").textContent="Riprendi: "+short(last.title)}
+  $("map").innerHTML=PARTS.map(([pn,ms])=>`<div class="part"><h3>${esc(pn)}</h3><div class="mods">`+ms.map(m=>{const ls=L.filter(l=>l.mod==m);if(!ls.length)return"";const all=ls.every(l=>nDone(l)==keys(l).length);return `<div class="mcard${all?" done":""}"><h4><span>${m=="13"?"P":+m}</span>${esc(MODS[m])}</h4><ol>`+ls.map(l=>`<li><a href="#${id(l)}"><span class="k">${m=="13"?"":(+m)+"."+l.les}</span><span>${esc(short(l.title))}</span><span class="dots">${keys(l).map(k=>`<i class="${st[id(l)+":"+k]?"on":""}"></i>`).join("")}</span></a></li>`).join("")+`</ol></div>`}).join("")+`</div></div>`).join("");
+  $("paths").innerHTML=Object.entries(PATHS).map(([k,[n,d]])=>{const ls=L.filter(l=>l.percorsi.includes(k));return `<div class="path" id="p-${k}"><h4>${esc(n)}</h4><p>${esc(d)} ${ls.length} lezioni.</p><ol>`+ls.map(l=>`<li><a href="#${id(l)}">${l.mod=="13"?"Progetto":(+l.mod)+"."+l.les} ${esc(short(l.title))}</a></li>`).join("")+`</ol></div>`}).join("");
+}
+function enhance(root){
+  root.querySelectorAll("table").forEach(t=>{const w=document.createElement("div");w.className="tw";t.parentNode.insertBefore(w,t);w.appendChild(t)});
+  root.querySelectorAll("a[href^='http']").forEach(a=>{a.target="_blank";a.rel="noopener"});
+  root.querySelectorAll("pre").forEach(pre=>{const b=document.createElement("button");b.className="copy";b.type="button";b.textContent="Copia";b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(pre.querySelector("code")?.innerText||pre.innerText);b.textContent="Copiato"}catch(e){b.textContent="Selezionalo a mano"}setTimeout(()=>b.textContent="Copia",1800)});pre.appendChild(b)});
+  const bar=[];
+  root.querySelectorAll("h2").forEach((h,i)=>{const t=h.textContent;h.id="s"+i;const m=t.match(/^Livello (\d)/);let lab=t;if(m){h.classList.add("lv","lv"+m[1]);lab="Livello "+m[1]}else if(/^Laboratorio/.test(t)){h.classList.add("lab");lab="Laboratorio"}else if(/^Percorso di studio/.test(t))lab="Percorso di studio";else if(/^Percorsi trasversali/.test(t))lab="Percorsi trasversali";else if(/^Dove eravamo/.test(t))lab="Dove eravamo";bar.push(`<a href="#" data-s="s${i}">${esc(lab)}</a>`)});
+  return bar.join("");
+}
+function showLesson(l){
+  $("home").hidden=true;$("lesson").hidden=false;st.last=id(l);save();
+  const m=l.mod;$("crumb").innerHTML=`<a href="#mappa">Lezioni</a> · ${m=="13"?"Progetto finale":"Modulo "+(+m)+" · "+esc(MODS[m])}`;
+  $("ltitle").textContent=short(l.title);
+  $("lmeta").innerHTML=(m=="13"?"":`<span>Lezione ${+m}.${l.les} · ${(l.parte.match(/lezione \d+ di \d+/)||[""])[0]}</span>`)+(l.durata?`<span>${esc(l.durata)}</span>`:"");
+  $("ltags").innerHTML=l.percorsi.map(k=>PATHS[k]?`<a href="#p-${k}">Percorso: ${esc(PATHS[k][0])}</a>`:"").join("");
+  const body=l.md.replace(/^# .*\n/,"").replace(/^\*\*(Parte|Durata|Percorsi)\*\*:.*\n/gm,"");
+  $("lbody").innerHTML=window.marked?marked.parse(body):"<pre>"+esc(body)+"</pre>";
+  $("lvbar").innerHTML=enhance($("lbody"));
+  $("lchk").innerHTML=(m=="13"?[["fine","Progetto consegnato"]]:LV).map(([k,n])=>`<label class="chk"><input type="checkbox" data-k="${id(l)}:${k}"${st[id(l)+":"+k]?" checked":""}> ${n}</label>`).join("");
+  markBar(l);
+  const i=L.indexOf(l),pv=L[i-1],nx=L[i+1];
+  $("pn").innerHTML=(pv?`<a class="b" href="#${id(pv)}">← ${esc(short(pv.title))}</a>`:"<span></span>")+(nx?`<a class="b fill" href="#${id(nx)}">${esc(short(nx.title))} →</a>`:"");
+  document.title=short(l.title)+" · Corso di AI per le DH";window.scrollTo(0,0);
+}
+function markBar(l){const map={"Livello 1":"l1","Livello 2":"l2","Livello 3":"l3","Laboratorio":"lab"};document.querySelectorAll("#lvbar a").forEach(a=>a.classList.toggle("on",!!st[id(l)+":"+map[a.textContent]]))}
+$("lvbar").addEventListener("click",e=>{const a=e.target.closest("a[data-s]");if(!a)return;e.preventDefault();document.getElementById(a.dataset.s).scrollIntoView()});
+
+/* ascolto: sintesi vocale del browser, frase per frase */
+const SEL="h2,h3,h4,p,li,blockquote,summary";
+const sp=window.speechSynthesis;let Q=[],qi=0,playing=false,voices=[];
+function loadVoices(){if(!sp)return;voices=sp.getVoices().filter(v=>/^it/i.test(v.lang));const sel=$("avoice");const prev=sel.value;sel.innerHTML=voices.map((v,i)=>`<option value="${i}">${esc(v.name.replace(/Microsoft |Google /,""))}</option>`).join("");if(prev&&+prev<voices.length)sel.value=prev;sel.hidden=!voices.length;document.querySelector("label[for=avoice]").hidden=!voices.length;$("anote").textContent=voices.length?"":"Nessuna voce italiana installata: il browser userà quella predefinita."}
+if(sp){loadVoices();sp.onvoiceschanged=loadVoices}else{$("audio").innerHTML='<span class="small">Questo browser non ha la lettura ad alta voce.</span>'}
+function chunks(t){t=t.replace(/\s+/g," ").replace(/·/g,",").replace(/→/g," poi ").replace(/×/g," per ").trim();if(!t)return[];const out=[];let cur="";for(const s of t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t]){if((cur+s).length>220&&cur){out.push(cur);cur=s}else cur+=s}if(cur.trim())out.push(cur);return out}
+function buildQ(){const body=$("lbody");Q=[];body.querySelectorAll(SEL).forEach(el=>{if(el.closest("pre,table"))return;const p=el.parentElement.closest(SEL);if(p&&body.contains(p))return;const d=el.closest("details");if(d&&!d.open&&el.tagName!="SUMMARY")return;chunks(el.textContent).forEach(t=>Q.push({el,t}))})}
+function mark(el){document.querySelectorAll(".md .reading").forEach(x=>x.classList.remove("reading"));if(el){el.classList.add("reading");const r=el.getBoundingClientRect();if(r.top<90||r.bottom>innerHeight-40)el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}}
+function speakNext(){if(!playing)return;if(qi>=Q.length){stopA();return}const q=Q[qi];mark(q.el);const u=new SpeechSynthesisUtterance(q.t);u.lang="it-IT";const v=voices[+$("avoice").value];if(v)u.voice=v;u.rate=+$("arate").value;u.onend=()=>{if(!playing)return;qi++;speakNext()};u.onerror=e=>{if(playing&&e.error!="interrupted"&&e.error!="canceled"){qi++;speakNext()}};sp.speak(u)}
+function stopA(){playing=false;if(sp)sp.cancel();mark(null);$("aplay").textContent="▶ Ascolta da qui";$("astop").hidden=true}
+function playA(){buildQ();if(!Q.length)return;const y=90;let i=Q.findIndex(q=>q.el.getBoundingClientRect().bottom>y);qi=i<0?0:i;playing=true;sp.cancel();$("aplay").textContent="⏸ Pausa";$("astop").hidden=false;speakNext()}
+if(sp){$("aplay").addEventListener("click",()=>{if(playing){playing=false;sp.cancel();$("aplay").textContent="▶ Riprendi";return}if($("aplay").textContent.includes("Riprendi")&&Q.length){playing=true;$("aplay").textContent="⏸ Pausa";speakNext();return}playA()});
+$("astop").addEventListener("click",stopA);
+$("arate").addEventListener("change",()=>{if(playing){sp.cancel();speakNext()}});
+$("avoice").addEventListener("change",()=>{if(playing){sp.cancel();speakNext()}});
+$("lbody").addEventListener("dblclick",e=>{const el=e.target.closest(SEL);if(!el||!sp)return;buildQ();const i=Q.findIndex(q=>q.el===el||el.contains(q.el)||q.el.contains(el));if(i<0)return;qi=i;playing=true;sp.cancel();$("aplay").textContent="⏸ Pausa";$("astop").hidden=false;speakNext()});}
+window.addEventListener("hashchange",()=>{if(sp)stopA()});
+function route(){
+  const h=location.hash.slice(1);const l=L.find(x=>id(x)===h);
+  if(l){showLesson(l);return}
+  $("lesson").hidden=true;$("home").hidden=false;document.title="Corso di AI per le DH";renderHome();
+  const t=h&&document.getElementById(h);if(t)t.scrollIntoView();else window.scrollTo(0,0);
+}
+document.addEventListener("change",e=>{const k=e.target.dataset&&e.target.dataset.k;if(!k)return;st[k]=e.target.checked;save();const l=L.find(x=>id(x)===st.last);if(l&&!$("lesson").hidden)markBar(l)});
+$("reset").addEventListener("click",()=>{const r=$("reset");if(r.dataset.sure){st={};save();renderHome();r.textContent="Azzera avanzamento";delete r.dataset.sure}else{r.dataset.sure=1;r.textContent="Conferma: azzera tutto"}});
+window.addEventListener("hashchange",route);
+$("gl").innerHTML=G.map(g=>`<div><b>${esc(g[0])}</b><br>${esc(g[1])}</div>`).join("");
+let toks=[],stp=0,T=1;
+const probs=c=>{const e=c.map(x=>Math.exp(x[1]/T)),s=e.reduce((a,b)=>a+b,0);return c.map((x,i)=>[x[0],e[i]/s])};
+function draw(){
+  $("line").innerHTML=toks.map((t,i)=>`<span class="tok${i==toks.length-1&&stp>0?" new":""}">${esc(t).replace(/ /g,"&nbsp;")}</span>`).join("");
+  if(stp>=S.length){$("cands").innerHTML="";$("note").textContent=S[S.length-1].n;$("step").disabled=true;return}
+  $("step").disabled=false;
+  const p=probs(S[stp].c),mx=Math.max(...p.map(x=>x[1]));
+  $("cands").innerHTML=p.map((x,i)=>`<button class="cand${x[1]==mx?" top":""}" data-c="${i}"><span>«${esc(x[0].trim())}»</span><span class="m" style="width:${(x[1]*100).toFixed(1)}%"></span><span>${(x[1]*100).toFixed(0)}%</span></button>`).join("");
+  $("note").textContent=S[stp].n||(stp>0&&S[stp-1].n)||"Scegli un candidato o premi Passo successivo.";
+}
+const pick=i=>{toks.push(S[stp].c[i][0]);stp++;draw()};
+const start=()=>{toks=[...S[0].p];stp=0;draw()};
+$("cands").addEventListener("click",e=>{const b=e.target.closest(".cand");if(b)pick(+b.dataset.c)});
+$("step").addEventListener("click",()=>{if(stp>=S.length)return;const p=probs(S[stp].c);let i=0;if(T<=.35){i=p.reduce((a,x,j)=>x[1]>p[a][1]?j:a,0)}else{let r=Math.random();for(;i<p.length-1;i++){r-=p[i][1];if(r<=0)break}}pick(i)});
+$("restart").addEventListener("click",start);
+$("temp").addEventListener("input",e=>{T=+e.target.value;$("tv").textContent=T.toFixed(1);draw()});
+start();
+/*CER*/
+["rif","pas","obar","omin"].forEach(x=>$(x).addEventListener("input",cer));
+cer();
+route();
+}
+</script>
+</body>
+</html>
